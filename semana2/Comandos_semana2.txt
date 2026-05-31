@@ -1,0 +1,6 @@
+pwd
+is
+mkdir semana2 
+touch Preguntas_semana2.txt
+touch Reflexion_semana2.txt
+touch Comandos_semana2.txt
